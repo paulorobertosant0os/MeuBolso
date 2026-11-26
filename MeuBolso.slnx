@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Project Path="src/MeuBolso.Application/MeuBolso.Application.csproj" Id="63de54fc-1cec-4ccf-a152-e7175f73896d" />
+  <Project Path="src/MeuBolso.Domain/MeuBolso.Domain.csproj" />
+</Solution>
